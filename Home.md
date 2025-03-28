@@ -11,6 +11,6 @@ StellaChatbot is a lightweight, responsive web application that delivers an inte
 ## Quick Links
 - Repository: [github.com/gkymak/stellaChatbot](https://github.com/gkymak/stellaChatbot)
 - Live Demo: [gkymak.github.io/stellaChatbot/](https://gkymak.github.io/stellaChatbot/) (demo mode)
-- Latest Release: [v1.0.0](https://github.com/gkymak/stellaChatbot/releases/tag/v1.0.0)
+- Latest Release: [v1.0.1](https://github.com/gkymak/stellaChatbot/releases/tag/v1.0.1)
 
 Built with ❤️ by Farbest AI Engineering.
