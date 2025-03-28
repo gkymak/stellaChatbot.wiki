@@ -3,7 +3,7 @@
 StellaChatbot is a lightweight, responsive web application that delivers an interactive conversational experience powered by the `gemma3:1b` language model via the Ollama API. This wiki provides detailed documentation to help you understand, set up, and use the chatbot.
 
 ## Navigation
-- [Getting Started](Getting-Started): Install and run StellaChatbot locally.
+- [Getting Started](https://github.com/gkymak/stellaChatbot/wiki/Getting%E2%80%90Started-with-StellaChatbot): Install and run StellaChatbot locally.
 - [Usage](Usage): How to interact with the chatbot.
 - [Architecture](Architecture): Technical overview and system flow.
 - [FAQ](FAQ): Answers to common questions and troubleshooting tips.
