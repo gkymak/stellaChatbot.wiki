@@ -5,8 +5,8 @@ StellaChatbot is a lightweight, responsive web application that delivers an inte
 ## Navigation
 - [Getting Started](https://github.com/gkymak/stellaChatbot/wiki/Getting%E2%80%90Started-with-StellaChatbot): Install and run StellaChatbot locally.
 - [Usage](https://github.com/gkymak/stellaChatbot/wiki/Usage): How to interact with the chatbot.
-- [Architecture](Architecture): Technical overview and system flow.
-- [FAQ](FAQ): Answers to common questions and troubleshooting tips.
+- [Architecture](https://github.com/gkymak/stellaChatbot/wiki/Architecture): Technical overview and system flow.
+- [FAQ](https://github.com/gkymak/stellaChatbot/wiki/FAQ): Answers to common questions and troubleshooting tips.
 
 ## Quick Links
 - Repository: [github.com/gkymak/stellaChatbot](https://github.com/gkymak/stellaChatbot)
